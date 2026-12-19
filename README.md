@@ -1,40 +1,21 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:09090B,50:111827,100:172554&text=REMILIOREMY&fontSize=48&fontColor=FFFFFF&fontAlignY=45&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=13&descAlignY=68&descColor=94A3B8" width="100%" /><br>Building digital experiences through code, creativity, and innovation.
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:09090B,100:172554&text=REMILIOREMY&fontSize=52&fontColor=FFFFFF&fontAlignY=43&desc=SOFTWARE%20DEVELOPER%20%2F%20TECH%20ENTHUSIAST&descSize=13&descAlignY=65&descColor=94A3B8" width="100%" /><br>Developing ideas into functional digital experiences.
 
-<br>"GitHub" (https://github.com/REMILIOREMY) · Software Development · Technology
+<br>"GitHub" (https://github.com/REMILIOREMY)
 
-</div>---
+</div><br>About Me
 
-"01 / PROFILE"
+I'm Remilio Remy, a developer interested in software engineering, web development, and digital innovation.
 
-I'm Remilio Remy, a developer with an interest in software engineering, web technologies, and digital product development.
+I enjoy building applications, exploring modern technologies, and creating practical solutions through code.
 
-My focus is on building practical, efficient, and well-structured applications. I enjoy exploring technologies, solving technical challenges, and turning ideas into functional digital experiences.
+- Focused on web and software development.
+- Interested in frontend and backend technologies.
+- Enjoy exploring new tools and frameworks.
+- Always learning and improving development skills.
 
-const remilioRemy = {
-    name: "Remilio Remy",
-    username: "REMILIOREMY",
-    role: "Software Developer",
-    interests: [
-        "Web Development",
-        "Software Engineering",
-        "UI/UX Design",
-        "Digital Innovation"
-    ],
-    currentlyExploring: [
-        "Modern Web Technologies",
-        "Backend Architecture",
-        "Application Development"
-    ],
-    mindset: "Learn. Build. Improve. Repeat."
-};
+<br>Technical Skills
 
----
-
-"02 / TECHNOLOGIES"
-
-Technologies and tools I work with and explore.
-
-Programming Languages
+Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,js,php,python" />
@@ -42,7 +23,7 @@ Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,express,tailwind" />
-</p>Database & Infrastructure
+</p>Database & Platforms
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,cloudflare,vercel" />
@@ -50,49 +31,53 @@ Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=vscode,git,github,figma" />
-</p>---
+</p><br>Featured Projects
 
-"03 / SELECTED PROJECTS"
+<table>
+<tr>
+<td width="50%" valign="top">EXAMBROWSER
 
-A selection of projects and digital products I have been developing.
+Web-based examination management system designed to organize digital examinations and administrative operations.
 
-EXAMBROWSER
+Stack: PHP · Tailwind CSS · SQLite
 
-Web-Based Examination Management System
+</td>
+<td width="50%" valign="top">ARAVA CREATIVE
 
-An examination platform designed to manage digital assessments, user access, examination sessions, and administrative operations.
+Creative and digital development identity focused on building digital products, web solutions, and technology projects.
 
-"PHP" "Tailwind CSS" "SQLite"
+Stack: Web Technologies · UI Design
 
-ARAVA CREATIVE
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">REMY PROJECTS
 
-Creative & Digital Development
+Personal development projects, programming experiments, utilities, and software concepts.
 
-A personal creative and development identity focused on digital products, web solutions, and technology-related projects.
+Stack: JavaScript · PHP
 
-"Web Development" "UI Design" "Digital Solutions"
+</td>
+<td width="50%" valign="top">MORE TO COME
 
-REMY PROJECTS
+Continuously exploring new ideas, technologies, and opportunities to build useful digital products.
 
-Personal Software Experiments
+Status: In Development
 
-A collection of programming experiments, utilities, automation concepts, and independent development projects.
+</td>
+</tr>
+</table><br>GitHub Statistics
 
-"JavaScript" "PHP" "Software Development"
+<div align="center"><a href="https://github.com/REMILIOREMY">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=REMILIOREMY&show_icons=true&hide_border=true&bg_color=09090B&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1" />
+</a>
+<a href="https://github.com/REMILIOREMY">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=REMILIOREMY&layout=compact&hide_border=true&bg_color=09090B&title_color=60A5FA&text_color=CBD5E1" />
+</a><br><br>
 
----
+<img width="85%" src="https://streak-stats.demolab.com?user=REMILIOREMY&hide_border=true&background=09090B&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=64748B" /></div><br>Contribution Activity
 
-"04 / GITHUB ANALYTICS"
-
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=REMILIOREMY&show_icons=true&hide_border=true&bg_color=09090B&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1&rank_icon=github" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=REMILIOREMY&layout=compact&hide_border=true&bg_color=09090B&title_color=60A5FA&text_color=CBD5E1" /><br><br>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=REMILIOREMY&hide_border=true&background=09090B&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=64748B" /></div>---
-
-"05 / CONTRIBUTION ACTIVITY"
-
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=REMILIOREMY&bg_color=09090B&color=CBD5E1&line=60A5FA&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" /></div>---
-
-"06 / CONNECT"
+<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=REMILIOREMY&bg_color=09090B&color=CBD5E1&line=60A5FA&point=FFFFFF&area=true&hide_border=true" width="100%" /></div><br>Connect With Me
 
 <div align="center"><a href="https://github.com/REMILIOREMY">
 <img src="https://img.shields.io/badge/GitHub-REMILIOREMY-18181B?style=for-the-badge&logo=github&logoColor=white" />
@@ -100,8 +85,8 @@ A collection of programming experiments, utilities, automation concepts, and ind
 
 <img src="https://komarev.com/ghpvc/?username=REMILIOREMY&style=flat-square&color=3B82F6&label=PROFILE+VIEWS" /><br><br>
 
-Ideas into code. Concepts into products.
+Building. Creating. Improving.
 
-Thanks for visiting my GitHub profile.
+Thanks for stopping by.
 
 </div>
