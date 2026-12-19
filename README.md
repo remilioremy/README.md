@@ -1,68 +1,124 @@
 <div align="center">REMILIOREMY
 
-"Full-Stack Developer | Web Developer | Tech Enthusiast"
+Pengembang Perangkat Lunak · Pengembang Web · Penggiat Teknologi
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Building+Digital+Experiences;Turning+Ideas+Into+Reality;Always+Learning+Something+New;Code.+Create.+Innovate." alt="Typing SVG" /><br>""GitHub" (https://img.shields.io/badge/GitHub-REMILIOREMY-181717?style=for-the-badge&logo=github)" (https://github.com/REMILIOREMY)
+Membangun ide menjadi solusi digital melalui teknologi dan kreativitas.
+
+""GitHub" (https://img.shields.io/badge/GitHub-REMILIOREMY-181717?style=flat-square&logo=github)" (https://github.com/REMILIOREMY)
 
 </div>---
 
-👨‍💻 About Me
+Tentang Saya
 
-Hey! I'm Remilio Remy, a developer passionate about technology, programming, and building digital solutions.
+Halo! Saya Remilio Remy, seorang pengembang yang memiliki ketertarikan pada pemrograman, pengembangan perangkat lunak, dan teknologi digital.
 
-I enjoy exploring new technologies, developing web applications, and transforming ideas into functional products.
+Saya berfokus pada pengembangan aplikasi serta eksplorasi berbagai teknologi untuk menciptakan produk digital yang fungsional, efisien, dan mudah digunakan.
 
-- 💻 Interested in Full-Stack Development.
-- 🌐 Building modern and responsive web applications.
-- ⚡ Exploring new technologies and frameworks.
-- 🛠️ Developing personal projects and digital tools.
-- 🚀 Always learning, experimenting, and improving.
+Bidang yang saya minati:
 
-«"Code is not just about writing instructions. It's about creating possibilities."»
+- Pengembangan aplikasi web (Frontend & Backend).
+- Perancangan antarmuka dan pengalaman pengguna.
+- Pengembangan sistem dan perangkat lunak.
+- Eksplorasi teknologi serta framework modern.
+- Otomatisasi dan pengembangan solusi digital.
 
 ---
 
-🧰 Tech Stack
+Teknologi & Peralatan
 
-Languages
+Teknologi yang digunakan dan dieksplorasi dalam pengembangan berbagai proyek.
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,php,python" />
-</p>Frameworks & Libraries
+Bahasa Pemrograman
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,express,tailwind" />
-</p>Tools & Platforms
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python" alt="HTML, CSS, JavaScript, PHP, Python" />
+</p>Framework & Library
 
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,git,github,figma,cloudflare,mysql,sqlite" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,express,tailwind" alt="React, Next.js, Vue, Node.js, Express, Tailwind CSS" />
+</p>Database & Infrastruktur
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,cloudflare,vercel" alt="MySQL, SQLite, Cloudflare, Vercel" />
+</p>Peralatan Pengembangan
+
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,git,github,figma" alt="Visual Studio Code, Git, GitHub, Figma" />
 </p>---
 
-🚀 Featured Projects
+Proyek Pilihan
 
-Project| Description| Technology
-EXAMBROWSER| Web-based examination management system.| PHP, Tailwind CSS, SQLite
-ARAVA CREATIVE| Digital creative and development projects.| Web Technologies
-REMY| Personal programming and development projects.| JavaScript, PHP
+Beberapa proyek pengembangan dan eksplorasi teknologi.
 
----
+<table>
+<tr>
+<td width="50%" valign="top">EXAMBROWSER
 
-📊 GitHub Statistics
+Sistem Manajemen Ujian Berbasis Web
 
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=REMILIOREMY&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=REMILIOREMY&layout=compact&theme=tokyonight&hide_border=true" /><br><img width="90%" src="https://streak-stats.demolab.com?user=REMILIOREMY&theme=tokyonight&hide_border=true" /></div>---
+Aplikasi ujian digital dengan fitur pengelolaan peserta, ruang ujian, administrasi, dan berbagai kebutuhan pelaksanaan ujian.
 
-🐍 Contribution Activity
+Teknologi
 
-<div align="center"><img src="https://raw.githubusercontent.com/REMILIOREMY/REMILIOREMY/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" /></div>---
+"PHP" "Tailwind CSS" "SQLite"
 
-🌐 Connect With Me
+</td>
+<td width="50%" valign="top">ARAVA CREATIVE
 
-<div align="center">""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/REMILIOREMY)
+Kreativitas & Pengembangan Digital
 
-</div>---
+Identitas kreatif yang berfokus pada pengembangan produk digital, solusi berbasis web, dan eksplorasi teknologi.
 
-<div align="center">Thanks for visiting my profile! 👋
+Fokus
 
-Building something meaningful, one line of code at a time.
+"Web Development" "UI/UX" "Digital Solutions"
 
-<img src="https://komarev.com/ghpvc/?username=REMILIOREMY&style=flat-square&color=00D9FF&label=PROFILE+VIEWS" /></div>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">REMY PROJECTS
+
+Proyek & Eksperimen Pemrograman
+
+Kumpulan proyek personal, eksperimen kode, utilitas, dan berbagai pengembangan perangkat lunak.
+
+Teknologi
+
+"JavaScript" "PHP"
+
+</td>
+<td width="50%" valign="top">PENGEMBANGAN LAINNYA
+
+Eksplorasi Teknologi
+
+Berbagai ide dan eksperimen untuk mempelajari teknologi baru serta mengembangkan kemampuan pemrograman.
+
+Fokus
+
+"Research" "Development"
+
+</td>
+</tr>
+</table>---
+
+Statistik GitHub
+
+<div align="center">Informasi aktivitas dan kontribusi dapat dilihat langsung melalui profil GitHub.
+
+<a href="https://github.com/REMILIOREMY?tab=repositories">
+<img src="https://img.shields.io/badge/Lihat%20Repositori-181717?style=for-the-badge&logo=github&logoColor=white" alt="Lihat Repositori" />
+</a><a href="https://github.com/REMILIOREMY?tab=stars">
+<img src="https://img.shields.io/badge/Repositori%20Favorit-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositori Favorit" />
+</a></div>---
+
+Hubungi Saya
+
+Terbuka untuk berbagi pengetahuan, berdiskusi mengenai teknologi, dan berkolaborasi dalam pengembangan proyek digital.
+
+<div align="center">""GitHub" (https://img.shields.io/badge/GitHub-REMILIOREMY-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/REMILIOREMY)
+
+<br><br>
+
+Terus Belajar · Terus Berkarya · Terus Berkembang
+
+</div>
